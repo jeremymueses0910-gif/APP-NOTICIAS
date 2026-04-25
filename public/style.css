@@ -1,0 +1,16 @@
+body { background-color: #080808; color: white; font-family: 'Inter', sans-serif; }
+.navbar { background: #000; border-bottom: 2px solid #ffff00; }
+.news-card { 
+    background: #121212; 
+    border: 2px solid #ffff00; 
+    height: 100%; 
+    transition: 0.3s; 
+}
+.news-card:hover { transform: translateY(-5px); box-shadow: 0 0 20px rgba(255, 255, 0, 0.4); }
+.card-img-top { 
+    height: 200px; 
+    object-fit: cover; 
+    border-bottom: 2px solid #ffff00; 
+}
+.text-warning { color: #ffff00 !important; }
+.btn-warning { border-radius: 0; background: #ffff00; font-weight: bold; }
